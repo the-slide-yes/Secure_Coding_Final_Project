@@ -1,0 +1,8 @@
+node_modules/
+dist/
+
+wordscollectionapi*.json
+
+.env
+.vercel
+.env*.local
